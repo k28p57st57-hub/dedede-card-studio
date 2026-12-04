@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/game-assets/:path*",
+      "destination": "https://dedede-tcg.vercel.app/:path*"
+    }
+  ]
+}
